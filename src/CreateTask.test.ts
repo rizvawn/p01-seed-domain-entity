@@ -1,5 +1,5 @@
-import { CreateTaskUseCase } from './CreateTaskUseCase';
-import { TaskStore } from './TaskStore';
+import { CreateTaskUseCase } from './CreateTaskUseCase.js';
+import { TaskStore } from './TaskStore.js';
 
 describe('CreateTask Use Case', () => {
     it('should create a new task and save it to the store', () => {
