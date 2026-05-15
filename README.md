@@ -1,3 +1,4 @@
+# TEST BRANCH
 ## Concept: Seed: Domain Entity + Use Case
 
 **What this demonstrates:** This repository establishes the core of the application, a pure Domain Entity containing business state, and a Use Case governing how the outside world interacts with that entity, supported by a basic in-memory store.
